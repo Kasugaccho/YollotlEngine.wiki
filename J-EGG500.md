@@ -1,6 +1,6 @@
 日本周辺の500mメッシュ海底地形データ （JODC-Expert Grid data for Geography，以下J-EGG500）の仕様を以下に示す．
 
-# J EGG500データフォーマット
+# J-EGG500データフォーマット
 
 `種別 緯度[度] 経度[度] 水深[ｍ]`
 

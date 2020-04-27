@@ -1,3 +1,3 @@
-Welcome to the Atl wiki!
+Welcome to the Yollotl wiki!
 
-![logo.png](https://github.com/Kasugaccho/Atl/blob/master/Picture/logo.png?raw=true)
+![logo.png](https://github.com/Kasugaccho/YollotlEngine/blob/master/Picture/logo.png?raw=true)
